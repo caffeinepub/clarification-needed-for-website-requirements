@@ -1,2 +1,3 @@
-# clarification-needed-for-website-requirements
-Exported from Caffeine project: Clarification needed for website requirements
+## Clarification needed for website requirements
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

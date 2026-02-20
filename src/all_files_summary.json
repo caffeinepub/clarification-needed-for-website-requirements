@@ -1,0 +1,14 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as the backend entry point with no implemented functionality.",
+  "feature_evidence.json": "Empty feature evidence report with no documented features.",
+  "frontend-file-summaries.txt": "JSON containing summaries of frontend files: App.tsx (placeholder welcome screen) and index.css (Tailwind with OKLCH color system).",
+  "frontend/index.css": "Tailwind CSS configuration with OKLCH color system variables for light and dark themes, including sidebar, chart, and UI component colors.",
+  "frontend/index.html": "HTML entry point with root div and module script loading main.tsx, titled 'Clarification needed for website requirements'.",
+  "frontend/src/App.tsx": "Main React component rendering a placeholder welcome screen with header, centered content prompting for project details, and footer with caffeine.ai attribution.",
+  "frontend/src/hooks/useActor.ts": "React hook managing backend actor creation with Internet Identity authentication, using React Query for caching and automatic query invalidation on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context provider and hook for Internet Identity authentication, managing login state, identity persistence, and AuthClient lifecycle with configurable options.",
+  "frontend/src/index.css": "Duplicate of frontend/index.css: Tailwind CSS configuration with OKLCH color system variables for light and dark themes.",
+  "frontend/src/main.tsx": "React application entry point wrapping App with QueryClientProvider and InternetIdentityProvider for state management and authentication.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending default theme with OKLCH color system, custom animations, container settings, and plugins for typography, container queries, and animations.",
+  "project_state.json": "Project metadata indicating a new project titled 'Clarification needed for website requirements' with no features, issues, or architectural notes yet defined."
+}

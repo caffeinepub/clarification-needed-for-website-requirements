@@ -1,0 +1,4 @@
+{
+  "frontend/src/App.tsx": "Main application component with a placeholder welcome screen, header, main content area, and footer with attribution.",
+  "frontend/src/index.css": "Global CSS file with Tailwind directives and OKLCH color system variables for light and dark modes."
+}

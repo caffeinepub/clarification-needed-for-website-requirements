@@ -1,0 +1,14 @@
+{
+  "kind": "build_request",
+  "title": "Clarification needed for website requirements",
+  "priority": "normal",
+  "requirements": [],
+  "constraints": [
+    "Unable to proceed without clear specification of website purpose and features"
+  ],
+  "nonGoals": [],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
